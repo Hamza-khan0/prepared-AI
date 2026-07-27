@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+# Local secrets and machine-specific configuration
+.env
+.env.*
+!.env.example
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Local source material, previews, and scratch files
+edexcel_pastpapers/
+output/
+tmp/
+/test_inference.py
+
+# Runtime data (directory placeholders remain tracked)
+database/*.sqlite3
+database/*.sqlite3-*
+database/artifacts/**
+!database/artifacts/.gitkeep
+
+# Downloaded ML checkpoints
+backend/models/checkpoints/**
+!backend/models/checkpoints/.gitkeep
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

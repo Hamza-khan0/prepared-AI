@@ -1,0 +1,21 @@
+fastapi==0.116.1
+uvicorn[standard]==0.35.0
+python-multipart==0.0.20
+python-dotenv==1.2.2
+PyMuPDF==1.26.3
+Pillow==11.3.0
+numpy==2.2.6
+opencv-python-headless==4.12.0.88
+transformers==4.53.3
+torch>=2.6,<3
+sentencepiece==0.2.0
+redis==8.0.1
+rq==2.10.0
+openai==2.46.0
+jsonschema==4.26.0
+reportlab==4.4.10
+pypdf==5.9.0
+
+# Tests
+pytest==8.4.1
+httpx==0.28.1
